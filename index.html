@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080c14">
+<meta name="description" content="Bazar Rei da Defender. Peças e acessórios selecionados para Land Rover Defender. Consulte disponibilidade e negocie diretamente com o Túlio.">
+<meta property="og:title" content="Bazar Rei da Defender | Peças e acessórios">
+<meta property="og:description" content="Uma seleção especial para quem vive o universo Defender.">
+<title>Bazar Rei da Defender | Peças e acessórios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080c14;--panel:#121926;--panel2:#172232;--ink:#f3f5f8;--muted:#a6afbe;--red:#e81d30;--navy:#1e2655;--line:#2b3547;--ok:#68dba2;--pending:#f4b557;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "DM Sans",Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+::-moz-selection{background:var(--red);color:#fff}::selection{background:var(--red);color:#fff}
+#app{min-height:100vh}.container{width:min(1220px,calc(100% - 48px));margin:auto}
+.topbar{padding:9px 0;background:#141d2a;color:#c4ccd8;text-transform:uppercase;font-size:10px;letter-spacing:2.2px;text-align:center;border-bottom:1px solid var(--line)}
+.nav{height:100px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line)}
+.brand{width:255px}.brand img{width:100%}.navlinks{display:flex;align-items:center;gap:26px;color:#cbd1da;font-size:13px;font-weight:700}
+.cta,.outline,.smallbtn{border:0;border-radius:8px;font-weight:800;text-transform:uppercase;letter-spacing:.7px;transition:transform .2s,background .2s}
+.cta:hover,.outline:hover,.smallbtn:hover{transform:translateY(-2px)}.cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;color:#fff;background:var(--red);padding:14px 20px}
+.outline{background:transparent;color:#fff;border:1px solid #8691a1;padding:13px 18px}.smallbtn{display:inline-flex;justify-content:center;align-items:center;background:#242f42;color:#fff;padding:9px 12px;font-size:12px}
+.hero{position:relative;min-height:480px;display:grid;grid-template-columns:1.12fr .88fr;gap:30px;align-items:center;padding:65px 0 85px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 82% 35%,rgba(232,29,48,.18),transparent 42%),linear-gradient(130deg,#0e1420,#080c14 64%)}
+.hero:after{content:"";position:absolute;left:47%;top:0;height:100%;width:120px;opacity:.18;background:linear-gradient(125deg,transparent 25%,#e81d30 25% 33%,#fff 33% 39%,transparent 39% 55%,#1e2655 55% 65%,transparent 65%);transform:skewX(-10deg)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#ff6b77;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800}.eyebrow:before{content:"";width:27px;height:3px;background:var(--red)}
+h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.3px}
+h1{font-size:clamp(76px,10.1vw,145px);margin:22px 0 18px}h1 span{color:var(--red)}.hero p{max-width:550px;font-size:16px;color:#bdc6d3}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero-art{position:relative;min-height:350px;border:1px solid #3b4350;border-radius:10px;background:linear-gradient(138deg,#202a3a 0%,#0b111e 65%);overflow:hidden;transform:rotate(-2deg)}
+.hero-art:before{content:"";position:absolute;inset:-20% 30%;transform:rotate(43deg);border-left:26px solid rgba(232,29,48,.85);border-right:11px solid rgba(255,255,255,.15);background:rgba(30,38,85,.4)}
+.hero-art:after{content:"";position:absolute;width:320px;height:320px;border:2px solid #fff;opacity:.15;right:-40px;top:-50px;border-radius:50%}
+.hero-art .artlogo{position:absolute;width:85%;max-width:490px;left:8%;top:30%;filter:drop-shadow(0 18px 16px #02030a)}
+.hero-art .stamp{position:absolute;bottom:18px;left:24px;color:#fff;font-family:"Barlow Condensed";font-size:25px;letter-spacing:3px;font-weight:800}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-top:-22px;position:relative;background:#101722;border-radius:10px;overflow:hidden}.strip>div{padding:18px 24px;border-right:1px solid var(--line)}.strip>div:last-child{border-right:0}.strip b{display:block;font-family:"Barlow Condensed";font-size:24px;letter-spacing:.4px}.strip span{color:var(--muted);font-size:12px}
+.section{padding:90px 0 48px}.section-title{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:25px}.section-title h2{font-size:clamp(48px,7vw,83px);margin:12px 0}.section-title p{max-width:420px;color:var(--muted);font-size:13px}
+.filters{display:flex;align-items:center;gap:11px;flex-wrap:wrap;padding:18px 0 30px;border-top:1px solid var(--line)}
+.search,.select{background:#151e2c;border:1px solid #344157;color:#fff;padding:12px;border-radius:7px;min-height:45px}.search{flex:1;min-width:220px}.select{min-width:158px}
+.counter{margin-left:auto;color:#bfc7d3;font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.product{border:1px solid #303a4b;background:#111925;border-radius:11px;overflow:hidden;transition:transform .18s,border-color .18s}.product:hover{transform:translateY(-4px);border-color:#778499}
+.product-media{position:relative;aspect-ratio:4/3;background:radial-gradient(circle at 55% 40%,#2d3c4e,#111724);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-media img{width:100%;height:100%;object-fit:cover}.product-media .placeholder{color:#718096;text-align:center;font-size:12px;letter-spacing:1px}.product-media .placeholder b{display:block;font:800 88px/.9 "Barlow Condensed";color:#283447}
+.badgestock{position:absolute;left:14px;top:14px;padding:7px 9px;background:#172433e8;border:1px solid #4f657e;border-radius:5px;color:#d7e5fa;font-weight:800;font-size:10px;letter-spacing:1.3px;text-transform:uppercase}
+.badgestock.held{background:#3c2b16;color:#ffca76;border-color:#886132}.badgestock.sold{background:#372328;color:#ff9ca4;border-color:#85505a}
+.product-body{padding:19px}.product-category{color:#d74b5d;font-size:10px;text-transform:uppercase;letter-spacing:2px;font-weight:800}
+.product h3{font-size:31px;margin:6px 0 10px;line-height:1.02;min-height:62px}.product-desc{color:#aeb9c8;font-size:13px;min-height:45px;line-height:1.5}
+.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:9px;padding-top:15px;border-top:1px solid #2d3647}.product-price{font:800 28px "Barlow Condensed"}.product-price small{display:block;font:11px "DM Sans";color:#8f9bad}
+.empty{padding:68px 24px;border:1px dashed #46516a;background:#101824;border-radius:11px;text-align:center;color:#b3bfcc}.empty h3{font-size:42px;color:#fff;margin:0 0 14px}
+.preview-label{font-size:11px;color:#f8b6bb;letter-spacing:2px;text-transform:uppercase;margin-bottom:15px;font-weight:800}
+.demo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.demo-card{background:linear-gradient(155deg,#192335,#111723);border:1px dashed #485369;padding:20px;min-height:210px;border-radius:10px;display:flex;flex-direction:column;justify-content:space-between}.demo-card .num{font:800 90px "Barlow Condensed";color:#2f3d51}.demo-card b{font:700 25px "Barlow Condensed";text-transform:uppercase}.demo-card small{color:#aeb7c6}
+.how{padding:72px 0;border-top:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:28px;background:#141e2a;border:1px solid #324050;border-radius:10px}.step .num{font:800 50px "Barlow Condensed";color:var(--red)}.step h3{font-size:28px;margin:8px 0}.step p{color:var(--muted);margin:0;font-size:13px}
+.footer{border-top:1px solid #31394a;padding:40px 0 55px;background:#0e141e}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.footer img{width:230px}.footer p{color:#929eae;font-size:12px;max-width:490px}.footer .links{display:flex;gap:16px;flex-wrap:wrap}
+.modal{border:1px solid #515e72;border-radius:14px;background:#111927;color:#fff;width:min(670px,calc(100% - 25px));max-height:90vh;padding:0;box-shadow:0 30px 150px #000d;overflow:auto}.modal::backdrop{background:#000c;backdrop-filter:blur(6px)}.modal-image{aspect-ratio:16/9;background:#202c3d}.modal-image img,.modal-image video{width:100%;height:100%;object-fit:contain}.modal-body{padding:27px}.modal-body h3{font-size:42px}.modal-body p{color:#bdc6d1}.modal-actions{display:flex;gap:10px;flex-wrap:wrap}.close{float:right;background:#232d3e;color:white;border:0;border-radius:6px;padding:5px 11px;font-size:19px}.sr-only{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}.disclaimer{font-size:11px;color:#9aa8ba;margin-top:16px}.offscreen{display:none!important}
+@media(max-width:890px){.hero{grid-template-columns:1fr;padding:42px 0 60px}.hero-art{min-height:240px}.grid,.steps,.demo-grid{grid-template-columns:repeat(2,1fr)}.navlinks a:not(.cta){display:none}h1{font-size:90px}.strip{margin-top:0}.section{padding-top:65px}}
+@media(max-width:600px){.container{width:min(100% - 28px,1220px)}.nav{height:86px}.brand{width:180px}.navlinks .cta{font-size:11px;padding:11px}.hero{gap:20px}.hero-art{min-height:220px}.hero-art .stamp{font-size:18px}h1{font-size:74px}.strip>div{padding:13px 9px}.strip b{font-size:18px}.strip span{font-size:10px}.grid,.steps,.demo-grid{grid-template-columns:1fr}.section-title{display:block}.product h3{min-height:0}.counter{width:100%;margin-left:0}.footer-inner{display:block}.footer .links{margin-top:20px}}
+</style>
+</head>
+<body>
+<div id="app">
+<div class="topbar">Peças, acessórios e histórias do universo Defender • Atendimento direto</div>
+<header class="container nav">
+<a class="brand" href="#inicio" aria-label="Início"><img src="assets/rei-da-defender.svg" alt="Rei da Defender" width="255" height="59"></a>
+<nav class="navlinks"><a href="#catalogo">O bazar</a><a href="#como-funciona">Como funciona</a><a class="cta" href="https://wa.me/554399284506?text=Ol%C3%A1%2C%20T%C3%BAlio!%20Quero%20saber%20mais%20sobre%20o%20Bazar%20Rei%20da%20Defender." target="_blank" rel="noopener noreferrer">Falar com Túlio ↗</a></nav>
+</header>
+<main>
+<section class="container hero" id="inicio">
+<div><div class="eyebrow">Edição especial • Bazar</div><h1>PEÇAS COM<br><span>HISTÓRIA.</span></h1><p>O lugar para encontrar peças, acessórios e oportunidades selecionadas do universo Land Rover Defender. Veja os detalhes e negocie diretamente com o Túlio, sem checkout e sem intermediários.</p>
+<div class="hero-actions"><a class="cta" href="#catalogo">Explorar o bazar ↓</a><a class="outline" href="#como-funciona">Como funciona</a></div></div>
+<div class="hero-art" aria-hidden="true"><img class="artlogo" src="assets/rei-da-defender.svg" alt=""><span class="stamp">BUILT FOR THE ADVENTURE</span></div>
+</section>
+<div class="container strip"><div><b>ESTILO BRITÂNICO</b><span>Identidade de quem vive Defender</span></div><div><b>SELEÇÃO EXCLUSIVA</b><span>Catálogo atualizado por item</span></div><div><b>COMPRA DIRETA</b><span>Conversa no WhatsApp do Túlio</span></div></div>
+<section class="container section" id="catalogo">
+<div class="section-title"><div><div class="eyebrow">Bazar Rei da Defender</div><h2>CATÁLOGO DE PEÇAS</h2></div><p>Fotografias, vídeo de cada peça, preço anunciado e consulta de disponibilidade em um só lugar.</p></div>
+<div class="filters" id="filters"><label class="sr-only" for="search">Buscar peças</label><input id="search" class="search" placeholder="Buscar peça, código ou palavra-chave..."><label class="sr-only" for="category">Categoria</label><select id="category" class="select"><option value="">Todas as categorias</option></select><label class="sr-only" for="sort">Ordenação</label><select id="sort" class="select"><option value="new">Mais recentes</option><option value="low">Menor preço</option><option value="high">Maior preço</option><option value="name">Nome A–Z</option></select><span id="counter" class="counter">Carregando...</span></div>
+<div class="grid" id="products" aria-live="polite"></div>
+<div id="empty" class="empty offscreen"><h3>O BAZAR ESTÁ SENDO PREPARADO.</h3><p>Estamos organizando fotos, vídeos e preços de cada peça. O catálogo será liberado quando os itens forem cadastrados.</p><a class="cta" target="_blank" rel="noopener noreferrer" href="https://wa.me/554399284506?text=Ol%C3%A1%2C%20T%C3%BAlio!%20Tenho%20interesse%20em%20pe%C3%A7as%20do%20Bazar%20Rei%20da%20Defender.">Avisar meu interesse ↗</a></div>
+<div id="demo" class="offscreen" style="margin-top:28px"><div class="preview-label">Prévia de layout • exemplos ilustrativos, não disponíveis para venda</div><div class="demo-grid">
+<div class="demo-card"><div class="num">01</div><div><b>Peças de carroceria</b><br><small>Fotos e valores após o cadastro</small></div></div>
+<div class="demo-card"><div class="num">02</div><div><b>Acessórios</b><br><small>Vídeos individuais com detalhes</small></div></div>
+<div class="demo-card"><div class="num">03</div><div><b>Acabamentos</b><br><small>Consulta direta de disponibilidade</small></div></div>
+</div></div>
+</section>
+<section class="container how" id="como-funciona">
+<div class="eyebrow">Direto e transparente</div><h2 style="font-size:clamp(48px,6vw,72px);margin:12px 0 28px">COMO FUNCIONA</h2>
+<div class="steps"><div class="step"><div class="num">01</div><h3>ENCONTRE A PEÇA</h3><p>Explore fotos, descrição, condição e preço do item que despertou seu interesse.</p></div>
+<div class="step"><div class="num">02</div><h3>CHAME O TÚLIO</h3><p>O botão abre o WhatsApp com o nome, código e preço da peça já preenchidos.</p></div>
+<div class="step"><div class="num">03</div><h3>COMBINE A COMPRA</h3><p>Confirme disponibilidade, pagamento e entrega diretamente com a equipe. O site não recebe pagamentos.</p></div></div>
+<p class="disclaimer">Aviso: disponibilidades e reservas dependem de confirmação da equipe. Abrir o WhatsApp não representa conclusão de pedido.</p>
+</section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div><img src="assets/rei-da-defender.svg" alt="Rei da Defender"><p>Bazar de peças e acessórios. Compra e condições negociadas diretamente com a equipe Rei da Defender.</p></div><div class="links"><a href="#catalogo">Catálogo</a><a href="#como-funciona">Como funciona</a><a href="https://wa.me/554399284506" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div></footer>
+</div>
+<dialog id="details" class="modal" aria-labelledby="detailTitle"><div id="modalContents"></div></dialog>
+<script src="assets/config.js"></script>
+<script>
+(function(){
+"use strict";
+var API=(window.BAZAR_CONFIG&&window.BAZAR_CONFIG.reservationApi)||"";
+var TURNSTILE=(window.BAZAR_CONFIG&&window.BAZAR_CONFIG.turnstileSiteKey)||"";
+var catalog=[],states={},active=null;
+var $=function(id){return document.getElementById(id)};
+var norm=function(s){return String(s||"").toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"")};
+var money=function(v){return Number.isFinite(Number(v))&&v!==null&&v!==""?new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"}).format(Number(v)):"Preço sob consulta"};
+var clean=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var wa=function(item){var msg="Olá, Túlio! Tenho interesse no item "+item.id+" • "+item.name+". Preço anunciado: "+money(item.price)+". Podemos conversar sobre disponibilidade e condições?";return "https://wa.me/554399284506?text="+encodeURIComponent(msg)};
+var avail=function(item){if(item.status==="vendido")return "vendido";var s=states[item.id];if(s&&s.status==="vendido")return "vendido";if(s&&s.status==="em_negociacao"&&new Date(s.expiresAt).getTime()>Date.now())return "em_negociacao";if(item.status==="em_negociacao"&&item.holdUntil&&new Date(item.holdUntil).getTime()>Date.now())return "em_negociacao";return "disponivel"};
+function tile(item){var st=avail(item),label=st==="vendido"?"Vendido":st==="em_negociacao"?"Em negociação":"Disponível";var badge=st==="vendido"?"sold":st==="em_negociacao"?"held":"";var media=item.images&&item.images[0]?'<img loading="lazy" src="'+clean(item.images[0])+'" alt="'+clean(item.name)+'">':'<div class="placeholder"><b>R/D</b>FOTO EM BREVE</div>';return '<article class="product"><div class="product-media">'+media+'<span class="badgestock '+badge+'">'+label+'</span></div><div class="product-body"><span class="product-category">'+clean(item.category||"Peça")+' • '+clean(item.id)+'</span><h3>'+clean(item.name)+'</h3><p class="product-desc">'+clean(item.description||"Confira os detalhes deste item.")+'</p><div class="product-bottom"><div class="product-price">'+money(item.price)+'</div><button class="smallbtn" data-id="'+clean(item.id)+'" aria-label="Ver detalhes de '+clean(item.name)+'">Ver peça ↗</button></div></div></article>'}
+function render(){var q=norm($("search").value),cat=$("category").value,sort=$("sort").value;var result=catalog.filter(function(p){return(!cat||p.category===cat)&&(!q||norm([p.name,p.description,p.category,p.id].join(" ")).includes(q))});result.sort(function(a,b){if(sort==="low")return Number(a.price||Infinity)-Number(b.price||Infinity);if(sort==="high")return Number(b.price||-1)-Number(a.price||-1);if(sort==="name")return a.name.localeCompare(b.name,"pt-BR");return String(b.createdAt||"").localeCompare(String(a.createdAt||""))});$("counter").textContent=result.length+" peça(s)";$("products").innerHTML=result.map(tile).join("");$("empty").classList.toggle("offscreen",catalog.length>0);$("demo").classList.toggle("offscreen",catalog.length>0);if(catalog.length&&result.length===0){$("products").innerHTML='<p style="color:#adbac9">Nenhuma peça encontrada com esses filtros.</p>'}}
+function openItem(item){active=item;var st=avail(item);var media=item.video?'<video controls playsinline preload="metadata" poster="'+clean((item.images||[])[0]||"")+'" src="'+clean(item.video)+'"></video>':item.images&&item.images[0]?'<img src="'+clean(item.images[0])+'" alt="'+clean(item.name)+'">':'<div class="placeholder" style="padding:90px;text-align:center;color:#9ca9b9">Foto em breve</div>';var sell=st==="disponivel";var reserve=(API&&TURNSTILE&&sell)?'<button id="reserve" class="outline" type="button">Reservar por 24h</button>':"";$("modalContents").innerHTML='<div class="modal-image">'+media+'</div><div class="modal-body"><button class="close" id="close" aria-label="Fechar">×</button><div class="product-category">'+clean(item.category||"Peça")+' • '+clean(item.id)+'</div><h3 id="detailTitle">'+clean(item.name)+'</h3><p>'+clean(item.description||"")+'</p><div class="product-price">'+money(item.price)+'</div><p style="font-size:12px">Situação: '+(st==="disponivel"?"Disponível":st==="vendido"?"Vendido":"Em negociação")+'</p><div class="modal-actions">'+(sell?'<a class="cta" id="wa" href="'+wa(item)+'" target="_blank" rel="noopener noreferrer">Negociar no WhatsApp ↗</a>':'<button class="smallbtn" disabled>Indisponível para nova reserva</button>')+reserve+'</div><p class="disclaimer" id="reservationMessage">A negociação e o pagamento acontecem fora do site.</p><div id="turnstileMount"></div></div>';$("details").showModal();$("close").onclick=function(){$("details").close()};if(reserve){$("reserve").onclick=function(){requestReserve(item)}}}
+async function requestReserve(item){if(!API||!TURNSTILE){return}var msg=$("reservationMessage");msg.textContent="Validando reserva...";var reserve=$("reserve");reserve.disabled=true;try{var token=await verifyHuman();var res=await fetch(API.replace(/\/$/,"")+"/reserve",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({itemId:item.id,turnstileToken:token})});var data=await res.json();if(!res.ok||!data.ok){throw Error(data.error||"Não foi possível reservar este item.")}states[item.id]={status:"em_negociacao",expiresAt:data.expiresAt};msg.textContent="Reserva provisória até "+new Date(data.expiresAt).toLocaleString("pt-BR")+". Abra o WhatsApp e confirme a negociação.";render();reserve.remove();window.open(wa(item),"_blank","noopener,noreferrer");}catch(err){msg.textContent=err.message||"Erro ao solicitar reserva";reserve.disabled=false}}
+function verifyHuman(){return new Promise(function(resolve,reject){if(!window.turnstile){reject(Error("Validação de segurança indisponível."));return}var el=$("turnstileMount");el.innerHTML="";window.turnstile.render(el,{sitekey:TURNSTILE,callback:resolve,"error-callback":function(){reject(Error("Não foi possível validar a reserva."))}})})}
+async function refresh(){if(!API||!catalog.length)return;try{var ids=catalog.map(function(i){return i.id}).join(",");var res=await fetch(API.replace(/\/$/,"")+"/status?ids="+encodeURIComponent(ids));if(res.ok){var j=await res.json();states=j.items||{};render()}}catch(e){console.warn("Disponibilidade em tempo real indisponível",e)}}
+async function boot(){try{var response=await fetch("data/products.json",{cache:"no-store"});if(!response.ok)throw Error("Não foi possível carregar o catálogo.");var data=await response.json();catalog=(Array.isArray(data)?data:(data.products||[])).filter(function(x){return x&&x.published===true&&x.id&&x.name});var cats=[...new Set(catalog.map(function(p){return p.category}).filter(Boolean))].sort();cats.forEach(function(c){var op=document.createElement("option");op.value=c;op.textContent=c;$("category").appendChild(op)});render();await refresh()}catch(err){$("counter").textContent="Não foi possível carregar o catálogo";$("products").innerHTML='<div class="empty">'+clean(err.message)+'</div>'}}
+$("search").addEventListener("input",render);$("category").addEventListener("change",render);$("sort").addEventListener("change",render);$("products").addEventListener("click",function(e){var button=e.target.closest("[data-id]");if(!button)return;var item=catalog.find(function(i){return i.id===button.getAttribute("data-id")});if(item)openItem(item)});$("details").addEventListener("click",function(e){if(e.target===$("details"))$("details").close()});boot();if(API)setInterval(refresh,60000);
+})();
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>
