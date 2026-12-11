@@ -1,5 +1,817 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-11",
-  "products": []
+  "products": [
+    {
+      "id": "RDB-001",
+      "name": "Jogo de rodas com pintura nova",
+      "category": "Rodas",
+      "price": 4000,
+      "description": "4 rodas; furação Defender e Discovery 1",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-001/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 1,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-002",
+      "name": "Jogo de rodas Tornado",
+      "category": "Rodas",
+      "price": 4000,
+      "description": "5 rodas, sendo a quinta de aço; pintura a refazer",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-002/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 2,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-003",
+      "name": "Jogo de rodas Defender até 2001, preto",
+      "category": "Rodas",
+      "price": 4000,
+      "description": "5 rodas; precisa de pintura",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-003/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 3,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-004",
+      "name": "Jogo de rodas Defender até 2001, prata",
+      "category": "Rodas",
+      "price": 3500,
+      "description": "4 rodas",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-004/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 4,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-005",
+      "name": "Jogo de rodas Boost, prata",
+      "category": "Rodas",
+      "price": 4500,
+      "description": "Inclui calotas",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-005/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 5,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-006",
+      "name": "Jogo de rodas Boost, preto",
+      "category": "Rodas",
+      "price": 4500,
+      "description": "Inclui calotas",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-006/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 6,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-007",
+      "name": "Jogo de rodas Wolf originais",
+      "category": "Rodas",
+      "price": 3500,
+      "description": "4 rodas; precisa de pintura",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-007/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 7,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-008",
+      "name": "Jogo de rodas Wolf invertidas",
+      "category": "Rodas",
+      "price": 3000,
+      "description": "4 rodas; offset invertido",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-008/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 8,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-009",
+      "name": "Jogo de rodas Wolf alargadas",
+      "category": "Rodas",
+      "price": 3000,
+      "description": "4 rodas modificadas",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-009/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 9,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-010",
+      "name": "Para-choque traseiro",
+      "category": "Para-choques e barras",
+      "price": 500,
+      "description": "Precisa de pintura",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-010/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 10,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-011",
+      "name": "Barra A com faróis de milha",
+      "category": "Para-choques e barras",
+      "price": 500,
+      "description": "Funcionamento dos faróis não confirmado",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-011/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 11,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-012",
+      "name": "Barra A de fibra",
+      "category": "Para-choques e barras",
+      "price": 600,
+      "description": "Não original; suporte para faróis",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-012/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 12,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-013",
+      "name": "Pontas do para-choque Discovery 1",
+      "category": "Para-choques e barras",
+      "price": 600,
+      "description": "Preço pelo par; precisam de pintura",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-013/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 13,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-014",
+      "name": "Barra A original Land Rover com faróis",
+      "category": "Para-choques e barras",
+      "price": 4500,
+      "description": "Inscrição Defender",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-014/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 14,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-015",
+      "name": "Para-choque dianteiro original Land Rover",
+      "category": "Para-choques e barras",
+      "price": 2500,
+      "description": "Suporte para guincho; falta parafuso",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-015/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 15,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-016",
+      "name": "Combo barra A e para-choque originais",
+      "category": "Para-choques e barras",
+      "price": 6000,
+      "description": "Mesmas peças dos dois anúncios individuais; não é estoque separado",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-016/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 16,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-017",
+      "name": "Para-choque dianteiro Todo Terreno",
+      "category": "Para-choques e barras",
+      "price": 2500,
+      "description": "Mesa de guincho; posição elevada",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-017/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 17,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-018",
+      "name": "Para-choque dianteiro com mesa e faróis",
+      "category": "Para-choques e barras",
+      "price": 2500,
+      "description": "Altura original; origem e faróis não confirmados",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-018/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 18,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-019",
+      "name": "Escada Discovery 1",
+      "category": "Escadas",
+      "price": 600,
+      "description": "Precisa de pintura",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-019/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 19,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-020",
+      "name": "Escada Defender com espaço para placa",
+      "category": "Escadas",
+      "price": 600,
+      "description": "Primeiro modelo Defender mostrado",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-020/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 20,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-021",
+      "name": "Escada Keko",
+      "category": "Escadas",
+      "price": 300,
+      "description": "Sem os dois suportes de fixação",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 21,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-022",
+      "name": "Escada completa com suporte de placa",
+      "category": "Escadas",
+      "price": 600,
+      "description": "Vai com fixações e parafusos; precisa de pintura",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 22,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-023",
+      "name": "Escada com fixações inferiores",
+      "category": "Escadas",
+      "price": 500,
+      "description": "Sem a chapinha superior",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 23,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-024",
+      "name": "Protetores de farol, conjunto 1",
+      "category": "Proteção e iluminação",
+      "price": 450,
+      "description": "Preço pelo conjunto",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 24,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-025",
+      "name": "Protetores de farol, conjunto 2",
+      "category": "Proteção e iluminação",
+      "price": 350,
+      "description": "Precisa de pintura",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 25,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-026",
+      "name": "Protetor de lanterna",
+      "category": "Proteção e iluminação",
+      "price": 150,
+      "description": "Preço por unidade; modelos variados",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-026/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 26,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-027",
+      "name": "Snorkel de fábrica",
+      "category": "Snorkels",
+      "price": 1000,
+      "description": "Retirado de uma Defender 2005, segundo o vídeo",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 27,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-028",
+      "name": "Snorkel reto estilo militar",
+      "category": "Snorkels",
+      "price": 350,
+      "description": "Modelo simples e reto",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-028/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 28,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-029",
+      "name": "Snorkel Safari com suporte",
+      "category": "Snorkels",
+      "price": 650,
+      "description": "Detalhe na pintura",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 29,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-030",
+      "name": "Snorkel Safari com boca recortada",
+      "category": "Snorkels",
+      "price": 500,
+      "description": "Inclui grelha; dois parafusos de fixação",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 30,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-031",
+      "name": "Cabeça de snorkel avulsa",
+      "category": "Snorkels",
+      "price": 300,
+      "description": "Diâmetro não informado",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 31,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-032",
+      "name": "Snorkel Safari para recuperação",
+      "category": "Snorkels",
+      "price": 250,
+      "description": "Precisa de reparo e pintura; faltam parafusos",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 32,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-033",
+      "name": "Jogo de molas Defender 110",
+      "category": "Suspensão e proteção",
+      "price": 1200,
+      "description": "Dianteiras e traseiras",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 33,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-034",
+      "name": "Jogo de molas Defender 90",
+      "category": "Suspensão e proteção",
+      "price": 1000,
+      "description": "Dianteiras e traseiras; dois conjuntos, preço por conjunto",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 34,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-035",
+      "name": "Peito de aço 4x4",
+      "category": "Suspensão e proteção",
+      "price": 850,
+      "description": "Uso anterior não confirmado",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-035/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 35,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-036",
+      "name": "Módulo inferior do ar-condicionado Defender",
+      "category": "Acessórios e mecânica",
+      "price": 10000,
+      "description": "Original; não é ar completo; sem grelhas; elétrica e ventilador revisados",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-036/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 36,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-037",
+      "name": "Protetor inferior do capô",
+      "category": "Acessórios e mecânica",
+      "price": 600,
+      "description": "Fixação por rebites",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 37,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-038",
+      "name": "Conjunto de porta-trecos",
+      "category": "Acessórios e mecânica",
+      "price": 1000,
+      "description": "Dois lados; retirado de Defender 110",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-038/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 38,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-039",
+      "name": "Mangueiras da turbina",
+      "category": "Acessórios e mecânica",
+      "price": 1000,
+      "description": "Dois conjuntos mostrados; preço por par",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-039/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 39,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-040",
+      "name": "Portas traseiras Defender 110 ou 130",
+      "category": "Carroceria",
+      "price": 6000,
+      "description": "Preço pelo par; peças para recuperar",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-040/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 40,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-041",
+      "name": "Capô TDI com suporte de estepe",
+      "category": "Carroceria",
+      "price": 2000,
+      "description": "Precisa pintar na cor do veículo",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-041/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 41,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-042",
+      "name": "Mesa de guincho",
+      "category": "Guincho e expedição",
+      "price": 800,
+      "description": "Para para-choque original, segundo o vídeo",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-042/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 42,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-043",
+      "name": "Guincho",
+      "category": "Guincho e expedição",
+      "price": 2000,
+      "description": "Retirado funcionando segundo o vídeo; capacidade não confirmada",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-043/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 43,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-044",
+      "name": "Combo mesa de guincho e guincho",
+      "category": "Guincho e expedição",
+      "price": 2500,
+      "description": "Mesmas peças dos dois anúncios individuais",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-044/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 44,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-045",
+      "name": "Engate militar tipo boca de jacaré",
+      "category": "Guincho e expedição",
+      "price": 600,
+      "description": "Retirado de uma Defender 130 militar",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-045/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 45,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-046",
+      "name": "Tanque auxiliar de combustível Defender 110",
+      "category": "Guincho e expedição",
+      "price": 3500,
+      "description": "Inox; com suportes; capacidade exata a confirmar",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-046/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 46,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-047",
+      "name": "Kit Highlander",
+      "category": "Acessórios",
+      "price": 1500,
+      "description": "Pá, machado, picareta e fixadores; sem uso segundo o vídeo",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-047/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 47,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-048",
+      "name": "Chapa de porta-malas Defender 110",
+      "category": "Acessórios",
+      "price": 500,
+      "description": "Cortes para os pontos de fixação",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 48,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-049",
+      "name": "Quebra-mato",
+      "category": "Acessórios",
+      "price": 300,
+      "description": "Várias unidades; preço por peça; origem não confirmada",
+      "condition": "",
+      "images": [
+        "assets/produtos/RDB-049/01.webp"
+      ],
+      "status": "disponivel",
+      "published": true,
+      "order": 49,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-050",
+      "name": "Teto Defender 130 + curvão",
+      "category": "Tetos, forros e vidros",
+      "price": 30000,
+      "description": "Teto com funilaria feita; referência a projeto 110 Crew Cab; único curvão compartilhado",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 50,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-051",
+      "name": "Teto HCPU + curvão",
+      "category": "Tetos, forros e vidros",
+      "price": 28000,
+      "description": "HCPU cabine simples; único curvão compartilhado entre os combos",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 51,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-052",
+      "name": "Teto HCPU avulso",
+      "category": "Tetos, forros e vidros",
+      "price": 15000,
+      "description": "Sem curvão; mesmo teto da oferta de combo",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 52,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-053",
+      "name": "Forro de teto Defender 90",
+      "category": "Tetos, forros e vidros",
+      "price": 3000,
+      "description": "Versão com teto solar",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 53,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-054",
+      "name": "Forro de teto Defender 130",
+      "category": "Tetos, forros e vidros",
+      "price": 3000,
+      "description": "Duas unidades de cada parte; preço por conjunto; origem 200 TDI",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 54,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-055",
+      "name": "Par de janelas laterais Defender 110",
+      "category": "Tetos, forros e vidros",
+      "price": 2500,
+      "description": "Janelas da mala com os vidros",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 55,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-056",
+      "name": "Bancos traseiros Defender 110",
+      "category": "Bancos",
+      "price": 1500,
+      "description": "Preço pelo conjunto",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 56,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "RDB-057",
+      "name": "Banco individual Rally Design",
+      "category": "Bancos",
+      "price": 2500,
+      "description": "Couro preto; instalação traseira para 110 ou 130",
+      "condition": "",
+      "images": [],
+      "status": "disponivel",
+      "published": true,
+      "order": 57,
+      "createdAt": "2026-12-11"
+    }
+  ]
 }
