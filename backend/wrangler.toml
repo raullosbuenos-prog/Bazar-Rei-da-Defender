@@ -1,0 +1,15 @@
+name = "bazar-rei-da-defender-reservas"
+main = "src/index.js"
+compatibility_date = "2026-12-11"
+
+[vars]
+ALLOWED_ORIGIN = "https://raullosbuenos-prog.github.io"
+CATALOG_URL = "https://raullosbuenos-prog.github.io/Bazar-Rei-da-Defender/data/products.json"
+
+[[durable_objects.bindings]]
+name = "INVENTORY"
+class_name = "InventoryDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["InventoryDO"]
