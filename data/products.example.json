@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "id": "RDB-001",
+      "name": "Nome da peça (EXEMPLO)",
+      "category": "Acessórios",
+      "price": null,
+      "description": "Substituir pela descrição real da peça e informar compatibilidade e condição.",
+      "condition": "A verificar",
+      "images": [
+        "assets/produtos/RDB-001/01.jpg"
+      ],
+      "video": "assets/produtos/RDB-001/video.mp4",
+      "status": "disponivel",
+      "holdUntil": null,
+      "createdAt": "2026-12-11",
+      "published": false
+    }
+  ]
+}
